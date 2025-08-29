@@ -1,0 +1,557 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+.area-overall{
+    height: 43px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 5px;
+}
+
+.nav-area{
+    
+    /* background-color: pink; */
+    max-width: 60em;
+    position: relative;
+    top: 10px;
+}
+
+.nav-list{
+    display: flex;
+    list-style: none;
+    font-size: 13px;
+    margin-left: 2em;
+    gap: 2em;
+}
+
+.button-nav{
+    display: flex;
+    list-style: none;
+    float: right;
+    position: relative;
+    left:22em;
+    bottom: 1em;
+    gap: 1em;
+}
+
+.werey{
+    border:none;
+}
+
+.fa-solid {
+    padding: 6px;
+    padding-left:8px ;
+    padding-right: 8px;
+    background-color: #ffffff;
+    border: 2px solid rgb(222, 218, 218);
+    border-radius: 7px;
+    box-shadow: 0px 3px 2px rgba(157, 158, 157, 0.5);
+    font-size: 11px;
+    font-weight: bold;
+    position: relative;
+    bottom: 0.2em;
+    cursor: pointer;
+    
+}
+
+.signup-button{
+    background-color: rgb(59, 212, 59);
+    color: #fff;
+    height: 25px;
+    width: 55px;
+    padding: 1px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 2px 0px rgba(41, 47, 37, 0.8);
+    cursor: pointer;
+}
+
+.login-button > button{
+    /* color: blue; */
+    padding: 6px;
+    padding-left:8px ;
+    padding-right: 8px;
+    background-color: #ffffff;
+    border: 2px solid rgb(222, 218, 218);
+    border-radius: 7px;
+    box-shadow: 0px 3px 2px rgba(157, 158, 157, 0.5);
+    font-size: 11px;
+    font-weight: bold;
+    position: relative;
+    bottom: 0.2em;
+    cursor: pointer;
+    /* box-shadow: 2px 4px 2px rgba(41, 47, 37, 0.4),-4px 4px 4px rgba(41, 47, 37, 0.4); */
+
+
+}
+.nav-list >li >span{
+    font-weight: bolder;
+}
+
+.marketcap{
+    width: 180px;
+}
+
+.bi-caret-down-fill{
+    color: red;
+    width: 30px;
+    font-size: 14px;
+
+}
+.bi-caret-down-fill > span{
+    font-family:  Arial;
+    font-size: 12px;
+    font-weight: 500;
+    
+}
+
+.bi-caret-up-fill{
+    color: rgb(42, 212, 42);
+    width: 30px;
+    font-size: 14px;
+}
+.bi-caret-up-fill > span{
+    font-family:  Arial;
+    font-size: 12px;
+    font-weight: 500;
+    
+}
+
+.nav2{
+    /* background-color: red; */
+    height: 10vh;
+    border-bottom: 1px solid rgba(0, 0, 0,0.1);
+}
+img{
+    width:3em;
+    position: relative;
+    top: 5px;
+    left: 16px;
+    border-radius: 50%;
+}
+.logo-text{
+    display: flex;
+    /* background-color: green; */
+    list-style: none;
+    width: 50em;
+    position: relative;
+    left: 4em;
+    bottom: 30px;
+    gap: 40px;
+    /* font-size: 10px; */
+}
+.logo-name{
+    font-weight: bolder;
+}
+.sec-nav{
+    font-size: 13px;
+    font-weight:550;
+    margin-top: 2px;
+
+}
+
+.right-nav{
+    display: flex;
+    /* justify-content: space-between; */
+   /* float: right; */
+   list-style: none;
+   position: relative;
+   bottom: 48px;
+   left: 62em;
+   /* background-color: orange; */
+   width: fit-content;
+   /* width: 60em; */
+   gap: 12px;
+}
+.candyimg{
+    width: 13px;
+    height: 23px;
+    position: relative;
+    left: -0.5px;
+    top: -1px;
+
+}
+.search-box{
+    height: 30px;
+    border-radius: 5px;
+    position: relative;
+    bottom: 8px;
+    background-color: rgb(244, 244, 244);
+    border: none;
+}
+.right-nav ::placeholder{
+    position: relative;
+    left: 30px;
+    font-weight: bold;
+}
+.bi-star-fill{
+    color: orange;
+}
+.bi-search{
+    position: relative;
+    right: 14.5em;
+    top: 2px;
+    font-size: 12px;
+    font-weight: bolder;
+}
+.bi-slash-square{
+    position: relative;
+    right: 3.8em;
+}
+.add-place{
+    background-color: rgba(0, 0, 0, 0.09);
+    height: 13vh;
+    width: 50em;
+    position: relative;
+    bottom: 20px;
+    left: 18em;
+}
+.header-place{
+    /* background-color: green; */
+
+}
+
+.header-place > h1  {
+    position: relative;
+    left: 2.1em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+}
+.header-place > p  {
+    position: relative;
+    left: 3em;
+    color: grey;
+}
+
+.header-place>p> span{
+    color: black;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.wholeswitch{
+    /* background-color: blue; */
+    height: 30px;
+    max-width: fit-content;
+    /* float: right; */
+    position: relative;
+    bottom: 40px;
+    right: -74em;
+    display: flex;
+    gap: 15px;
+    
+}
+
+.wholeswitch > span{
+    position: relative;
+    top: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 12px;
+    color: rgb(27, 25, 25);
+}
+
+
+.switch{
+    position: relative;
+    width: 50px;
+    height: 15px;
+    background-color: #ccc;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.slider{
+    position: absolute;
+    top: -4px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 22%;
+    transition: transform 0.3s ease;
+    border: 2px solid black;
+}
+
+.switch.checked{
+    background-color: #4caf50;
+}
+.switch.checked .slider{
+    transform: translateX(25px);
+    border: 2px solid #4caf50;
+}
+
+.all-box{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    position: relative;
+    left: 2em;
+    top: 2em;
+    /* margin-left: 10px; */
+}
+
+.first-twobox{
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.box-1{
+    height: 17vh;
+    /* background-color: red; */
+    width: 27em;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.box-1> span{
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(38, 37, 37);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.box-1 > span2{
+    position: relative;
+    top: 20px;
+    left: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    color: grey;
+}
+/*first box green */
+.box-1 > div {
+    /* background-color: green; */
+    position: relative;
+    left: 230px;
+    bottom: 34px;
+    width: 12em;
+    height: 15vh;
+    
+}
+.box-2{
+    height: 17vh;
+    /* background-color: pink; */
+    max-width: 27em;
+    border-radius: 10px;
+    border: 1px solid grey;
+    
+}
+
+.box-2> span{
+    /* background-color: red; */
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(38, 37, 37);
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.box-2 > span2{
+    position: relative;
+    top: 20px;
+    left: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    color: grey;
+}
+
+/*second box red */
+.box-2 > div{
+    /* background-color: red; */
+    position: relative;
+    left: 230px;
+    bottom: 34px;
+    width: 12em;
+    height: 15vh;
+}
+
+.box-3{
+    height: 35vh;
+    /* background-color: brown; */
+    width: 27em;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.box-3 > span1{
+    position: relative;
+    left: 15px;
+    top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: green; */
+}
+
+.box-3 >span1> span2{
+    float: right;
+    position: relative;
+    right: 3em;
+    font-size: 13px;
+    color: rgb(68, 65, 65);
+}
+.box-3 > div> img{
+    width: 25px;
+    height: 25px;
+    
+}
+.box-3 > div{
+    /* background-color: green; */
+    height: 50px;
+    position: relative;
+    row-gap: 10px;
+    top: 35px;
+}
+.box-3 > div> span{
+    position: relative;
+    left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(56, 53, 53);
+}
+
+.first-box3{
+    /* background-color: green; */
+}
+.first-box3 > span2{
+    /* float: right; */
+    position: relative;
+    top: 0px;
+    left: 14em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.second-box3{
+    /* background-color: green; */
+}
+
+.second-box3 > span2{
+    /* float: right; */
+    position: relative;
+    top: 0px;
+    left: 11.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.third-box3{
+    /* background-color: green; */
+}
+
+.third-box3 > span2{
+    /* float: right; */
+    position: relative;
+    top: 0px;
+    left: 11.3em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.box-4{
+    height: 35vh;
+    /* background-color: black; */
+    width: 27em;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.box-4 > span1{
+    position: relative;
+    left: 15px;
+    top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: green; */
+}
+
+.box-4 >span1> span2{
+    float: right;
+    position: relative;
+    right: 3em;
+    font-size: 13px;
+    color: rgb(68, 65, 65);
+}
+.box-4 > div> img{
+    width: 25px;
+    height: 25px;
+    
+}
+.box-4 > div{
+    /* background-color: green; */
+    height: 50px;
+    position: relative;
+    row-gap: 10px;
+    top: 35px;
+}
+.box-4 > div> span{
+    position: relative;
+    left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(56, 53, 53);
+}
+
+.first-box4{
+    /* background-color: green; */
+}
+.first-box4 > span2{
+    /* float: right; */
+    position: relative;
+    top: 0px;
+    left: 12em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.second-box4{
+    /* background-color: green; */
+}
+
+.second-box4 > span2{
+    /* float: right; */
+    position: relative;
+    top: 0px;
+    left: 14.1em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.third-box4{
+    /* background-color: green; */
+}
+
+.third-box4 > span2{
+    /* float: right; */
+    position: relative;
+    top: 0px;
+    left: 15em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+
+
+
+
